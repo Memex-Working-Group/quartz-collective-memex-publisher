@@ -8,10 +8,15 @@ Quartz is a set of tools that helps you publish your [digital garden](https://jz
 
 [Join the Discord Community](https://discord.gg/cRFFHYye7t)
 
-## Sponsors
+## To Build
 
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+``` bash
+git clone https://github.com/jackyzha0/quartz.git
+cd quartz
+npm i
+npx quartz build
+cd  public
+python3 -m http.server
+```
+
+Go to [https://localhost:8000](https://localhost:8000) and you will see the quartz site running
